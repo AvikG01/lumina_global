@@ -1,0 +1,45 @@
+{
+  "admins": [
+    {
+      "_id": "6acea7172a08735f0a58e9b7",
+      "username": "admin@coursify.com",
+      "password": "password123"
+    }
+  ],
+  "users": [
+    {
+      "_id": "6acea717d1c6a3efdb048644",
+      "username": "user@coursify.com",
+      "password": "password123",
+      "purchasedCourses": [
+        "6acea717f727cc6911f524db"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "_id": "6acea717f727cc6911f524db",
+      "title": "Full Stack MERN Development Bootcamp",
+      "description": "Master MongoDB, Express, React, and Node.js with real-world industry capstone projects.",
+      "price": "4999",
+      "imageLink": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&auto=format&fit=crop&q=60",
+      "published": true
+    },
+    {
+      "_id": "6acea717b1408f9e6faf882b",
+      "title": "Modern UI/UX Design System with Material UI",
+      "description": "Design intuitive, accessible, and high-converting web applications with MUI and Figma.",
+      "price": "3499",
+      "imageLink": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=800&auto=format&fit=crop&q=60",
+      "published": true
+    },
+    {
+      "_id": "6acea717d675c6fc7e4bb605",
+      "title": "Advanced AI & Machine Learning Foundations",
+      "description": "Deep dive into Python, neural networks, LLM integrations, and modern predictive analytics.",
+      "price": "6499",
+      "imageLink": "https://images.unsplash.com/photo-1677442136019-21780efad99a?w=800&auto=format&fit=crop&q=60",
+      "published": true
+    }
+  ]
+}

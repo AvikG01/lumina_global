@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --unesco-blue: #0077D4;
+    --lumina-teal: #00B4D8;
+    --bg-cosmos: #070D18;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #070D18;
+    color: #F1F5F9;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-image: 
+      radial-gradient(circle at 15% 15%, rgba(0, 119, 212, 0.15) 0%, transparent 45%),
+      radial-gradient(circle at 85% 20%, rgba(0, 180, 216, 0.12) 0%, transparent 40%),
+      radial-gradient(circle at 50% 85%, rgba(14, 165, 233, 0.1) 0%, transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+/* Glassmorphic Presentation Tokens */
+.glass-panel {
+  background: rgba(15, 26, 54, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 15, 30, 0.37);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-panel-hover:hover {
+  background: rgba(17, 30, 60, 0.85);
+  border-color: rgba(0, 180, 216, 0.35);
+  box-shadow: 0 16px 40px -10px rgba(0, 180, 216, 0.25);
+  transform: translateY(-4px);
+}
+
+.glass-nav {
+  background: rgba(7, 13, 24, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%), rgba(11, 19, 43, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-input {
+  background: rgba(7, 13, 24, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #F8FAFC;
+  transition: all 0.2s ease;
+}
+.glass-input:focus {
+  outline: none;
+  border-color: #00B4D8;
+  box-shadow: 0 0 0 2px rgba(0, 180, 216, 0.25);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #070D18;
+}
+::-webkit-scrollbar-thumb {
+  background: #1C2541;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0077D4;
+}
